@@ -1,4 +1,18 @@
 /**
+ * EmbelJS - Embedded Elements Javascript
+ *
+ * A tiny framework for building HTML with plain function calls (see README.md and docs/).
+ *
+ * Architecture in one paragraph: all element creation flows through internal_componentGeneric,
+ * which appends every new element to internal_activeParent (initially document.body). Scoped
+ * functions, eParentTo and ePrepare temporarily switch internal_activeParent and always restore
+ * the previous value afterwards — internal_safeBodyCall guarantees that restoration even when a
+ * body throws. There is no build step: embel.umd.js is this same code wrapped in an
+ * immediately invoked function (IIFE) and must be manually repeated in, and kept in sync
+ * with, this file (see CONTRIBUTING.md).
+ */
+
+/**
  * Matches possible values you can insert into builtin Embel components.
  * The argument system is designed to be flexible, so you can work however you like (even putting the children before the attributes)
  * @template {Node} T

@@ -1,6 +1,21 @@
 const { eParentTo, e, eText, eWebcomponent, eCss, ePrepare, eFragment } =
   (() => {
     /**
+     * EmbelJS - Embedded Elements Javascript
+     *
+     * A tiny framework for building HTML with plain function calls (see README.md and docs/).
+     *
+     * Architecture in one paragraph: all element creation flows through internal_componentGeneric,
+     * which appends every new element to internal_activeParent (initially document.body). Scoped
+     * functions, eParentTo and ePrepare temporarily switch internal_activeParent and always restore
+     * the previous value afterwards — internal_safeBodyCall guarantees that restoration even when a
+     * body throws. This file is the UMD variant of embel.esm.js: the same code, wrapped in this
+     * immediately invoked function (IIFE), because browsers can't use `export`. Any change to
+     * embel.esm.js must therefore be manually repeated here to keep the two in sync (see
+     * CONTRIBUTING.md).
+     */
+
+    /**
      * Matches possible values you can insert into builtin Embel components.
      * The argument system is designed to be flexible, so you can work however you like (even putting the children before the attributes)
      * @template {Node} T

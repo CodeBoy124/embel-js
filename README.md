@@ -1,7 +1,6 @@
 # EmbelJS - Embedded Elements Javascript
 
-[![Crafted by Human](./docs/crafted-white.svg)](https://madebyhuman.iamjarl.com)
-![v0.0.0](https://img.shields.io/badge/v0.1.0-orange)
+![v0.1.1](https://img.shields.io/badge/v0.1.1-orange)
 
 ![EmbelJS logo](./docs/logo.png)
 
@@ -34,8 +33,12 @@ You might have noticed there are ESM and UMD versions of the library. For those 
 
 For the more advanced users, that have already read the get started, you can find the reference [here](./docs/reference.md)
 
-## Crafted by Human
+## Contributing
 
-[![Crafted by Human](https://madebyhuman.iamjarl.com/badges/crafted-white.svg)](https://madebyhuman.iamjarl.com)
+Want to help build EmbelJS itself? The [contributing guide](./CONTRIBUTING.md) explains how the codebase is structured, how the tests work, and how the ESM and UMD versions are kept in sync.
 
-So far, this project has been entirely made by hand, without AI involvement.
+## Co-created with AI
+
+[![Co-created with AI](https://madebyhuman.iamjarl.com/badges/co-created-white.svg)](https://madebyhuman.iamjarl.com)
+
+AI has been used to document existing code.

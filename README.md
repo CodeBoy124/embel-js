@@ -41,4 +41,4 @@ Want to help build EmbelJS itself? The [contributing guide](./CONTRIBUTING.md) e
 
 [![Co-created with AI](https://madebyhuman.iamjarl.com/badges/co-created-white.svg)](https://madebyhuman.iamjarl.com)
 
-AI has been used to document existing code.
+AI has been used to document existing code and generate unit tests. All outputs have been verified by a human.

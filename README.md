@@ -1,6 +1,6 @@
 # EmbelJS - Embedded Elements Javascript
 
-![v0.1.1](https://img.shields.io/badge/v0.1.1-orange)
+![v0.1.2](https://img.shields.io/badge/v0.1.2-orange)
 
 ![EmbelJS logo](./docs/logo.png)
 

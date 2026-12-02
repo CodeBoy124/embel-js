@@ -17,8 +17,9 @@ embel-js/
 │   └── umd/            Small example apps using embel.umd.js
 └── tests/
     ├── index.html      Entry point: open this in a browser to run the tests
-    ├── main.js         The actual test cases
-    └── testing.js      Minimal test framework (built with EmbelJS itself)
+    ├── main.js         Imports the subject files and calls them, in display order
+    ├── testing.js      Minimal test framework (built with EmbelJS itself)
+    └── subjects/       One file per TestSubject, each a default-exported function
 ```
 
 There is **no package.json, bundler or build step**: both library files are handwritten and served directly to the browser. To try anything, open one of the HTML files (tests, examples) in a browser — a local static server works best, e.g. `python -m http.server` from the repo root.
@@ -104,6 +105,8 @@ TestSubject("functionUnderTest", () => {
 ```
 
 Each case is an array with any number of values, which is spread into the processor as separate arguments — so the processor's signature defines the shape of each case. `[input1, expected1]` with `(input, expected) => ...` and `[expected1]` with `(expected) => ...` are both fine; the convention is up to you as long as the processor matches. Prefer building elements inside `ePrepare(...)` or `eParentTo(...)` and asserting on `innerHTML`/`outerHTML`, like the existing cases do. If you add a test for a bug fix, keep the failing input in the list so it stays covered.
+
+Tests are grouped one `TestSubject` per file in `tests/subjects/` (e.g. `eCss.js`), each exporting a single function as its default export. Add new subjects there and import and call them from `tests/main.js`, in the order you want them to appear on the page — that file only wires the subjects together and contains no test cases itself.
 
 ## Examples
 

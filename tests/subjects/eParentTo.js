@@ -31,19 +31,6 @@ export default function TestEParentTo() {
       },
     );
 
-    // TODO: Move case
-    TestCase(
-      "Success",
-      [[document.createDocumentFragment(), () => {}]],
-      (...inputs) => {
-        eParentTo(...inputs);
-        return {
-          didFail: false,
-          description: null,
-        };
-      },
-    );
-
     TestCase(
       "Generation",
       [

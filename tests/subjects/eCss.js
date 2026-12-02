@@ -43,6 +43,7 @@ export default function TestECss() {
         ],
         [{ width: "100px", height: "50px" }, "height", "50px"],
         [{ border: null }, "border", ""],
+        [{ left: 0, top: 0 }, "top", "0px"],
       ],
       (styles, style_key, expected) => {
         let element = null;

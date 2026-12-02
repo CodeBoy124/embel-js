@@ -1,5 +1,7 @@
 import { e, eCss } from "../embel.esm.js";
 
+export class DummyClass {}
+
 const { Span, Details, Summary, Ul, Li, H2 } = e;
 
 const OK_COLOR = "#060";
